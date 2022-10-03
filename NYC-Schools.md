@@ -39,7 +39,7 @@ Instead of displaying schools as a list, the schools can be put on a map since t
 ### School Details screen(Scrollable)
 <kbd> <img src="https://drive.google.com/uc?export=view&id=1rUFTBRjr72eClngi2MH7mHm5Iv2M2ulA" width="400"> </kbd>
 
-### Search screen1
+### Search screen1. Can search based on all fields in the school. dbn, name, address, city, zip, overview etc
 <kbd> <img src="https://drive.google.com/uc?export=view&id=10_bjBQ_fPOXA500Bgkd0LohU2blbELM6" width="400"> </kbd>
 
 ### Search screen with results
