@@ -6,7 +6,11 @@
 - Fetches NYC High schools SAT scores dated 2012 from https://data.cityofnewyork.us/Education/2012-SAT-Results/f9bf-2cp4 through NYC OpenData services
 - Lists the directory
 - Allows sorting of schools based on various criteria like graduation rate, total students, SAT scores, SAT ranking etc
-= Displays a school details screen which shows more information about the school
+- Displays a school details screen which shows more information about the school including SAT raking in reading, writing and math.
+
+### NOTES
+- During sort, if a school has invalid data associated with the sort criteria, its always pushed to the bottom of the list. 
+- Schools details screen will only display valid SAT data for the school. In case of invalid data, the data will be shown as "not available"
 
 ### Technologies used
 
@@ -16,7 +20,8 @@ Swift Language
 Swift Combine. This is my first attempt at using Combine. Familiar with RxSwift.
 UIKit
 iOS Network API's to fetch data school directory and details
-Additional possibilities
+
+### Additional possibilities
 
 Instead of displaying schools as a list, the schools can be put on a map since the directory has school location data(latitude and longitude)
 
