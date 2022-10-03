@@ -23,19 +23,19 @@ Instead of displaying schools as a list, the schools can be put on a map since t
 ## Screenshots
 
 ### Loading Screen
-<img src="https://drive.google.com/uc?export=view&id=11vSGF9CQMgXpBHmwdltNwIyY43JaHnjL" width="400">
+<kbd> <img src="https://drive.google.com/uc?export=view&id=11vSGF9CQMgXpBHmwdltNwIyY43JaHnjL" width="400"> </kbd>
 
 ### Schools Directory
-<img src="https://drive.google.com/uc?export=view&id=1jWFDhE5LFG870vQpnwPLiloDBqzousxH" width="400">
+<kbd> <img src="https://drive.google.com/uc?export=view&id=1jWFDhE5LFG870vQpnwPLiloDBqzousxH" width="400"> </kbd>
 
 ### Sort Options
-<img src="https://drive.google.com/uc?export=view&id=1f9Ihv9WbaRDXuLlxcsFeKS6NG5v8lru7" width="400">
+<kbd> <img src="https://drive.google.com/uc?export=view&id=1f9Ihv9WbaRDXuLlxcsFeKS6NG5v8lru7" width="400"> </kbd>
 
 ### School Details screen(Scrollable)
-<img src="https://drive.google.com/uc?export=view&id=1rUFTBRjr72eClngi2MH7mHm5Iv2M2ulA" width="400">
+<kbd> <img src="https://drive.google.com/uc?export=view&id=1rUFTBRjr72eClngi2MH7mHm5Iv2M2ulA" width="400"> </kbd>
 
 ### Search screen1
-<img src="https://drive.google.com/uc?export=view&id=10_bjBQ_fPOXA500Bgkd0LohU2blbELM6" width="400">
+<kbd> <img src="https://drive.google.com/uc?export=view&id=10_bjBQ_fPOXA500Bgkd0LohU2blbELM6" width="400"> </kbd>
 
 ### Search screen with results
-<img src="https://drive.google.com/uc?export=view&id=1ALU3PnQBYDqnP7BMjv3o9TABrh3XIJEL" width="400">
+<kbd> <img src="https://drive.google.com/uc?export=view&id=1ALU3PnQBYDqnP7BMjv3o9TABrh3XIJEL" width="400"> </kbd>
